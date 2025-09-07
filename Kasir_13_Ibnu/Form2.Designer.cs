@@ -58,11 +58,9 @@
             Harga = new DataGridViewTextBoxColumn();
             Jumlah = new DataGridViewTextBoxColumn();
             Total = new DataGridViewTextBoxColumn();
-            numericUpDown1 = new NumericUpDown();
             grpdaftar.SuspendLayout();
             grpjumlah.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewbrg).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             SuspendLayout();
             // 
             // grpdaftar
@@ -333,19 +331,11 @@
             Total.Name = "Total";
             Total.ReadOnly = true;
             // 
-            // numericUpDown1
-            // 
-            numericUpDown1.Location = new Point(169, 294);
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(120, 23);
-            numericUpDown1.TabIndex = 19;
-            // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 488);
-            Controls.Add(numericUpDown1);
             Controls.Add(dataGridViewbrg);
             Controls.Add(btnKembali);
             Controls.Add(btnCancel);
@@ -366,7 +356,6 @@
             grpjumlah.ResumeLayout(false);
             grpjumlah.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewbrg).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -408,6 +397,5 @@
         private DataGridViewTextBoxColumn Harga;
         private DataGridViewTextBoxColumn Jumlah;
         private DataGridViewTextBoxColumn Total;
-        private NumericUpDown numericUpDown1;
     }
 }
